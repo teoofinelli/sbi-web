@@ -8,6 +8,7 @@ Sitio estático (HTML + CSS + JS, sin dependencias ni build). Abrir `index.html`
 - `main.js` — menú móvil, slider de la portada (6,5 s, con pausa y pestañas) y animaciones suaves.
 - `i18n.js` — versión en español. El inglés está en `index.html`; cada texto traducible tiene `data-i18n="clave"` y su versión en español está en `i18n.js` con la misma clave. La web se abre en el idioma del navegador, recuerda la elección del visitante y acepta `?lang=es` o `?lang=en` en el link.
 - `assets/` — fotos de la portada (`hero-1` a `hero-4`, rotan solas) y favicon.
+- `assets/purpose-*.jpg` — fotos de los cinco pilares (sección «Our purpose»). La 01, 02, 03 y 05 son de Pexels (licencia libre, sin obligación de créditos): Kampus Production, Greta Hoffman, Tima Miroshnichenko y omer havivi. La 04 es una foto propia de SBI.
 
 ## Cambios habituales
 - **Textos:** el inglés se edita en `index.html` y el español en `i18n.js`.

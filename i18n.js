@@ -6,6 +6,7 @@
 (function () {
   /* ES:start */
   const ES = {
+    "nav.purpose": "Propósito",
     "nav.who": "Quiénes somos",
     "nav.what": "Qué hacemos",
     "nav.approach": "Nuestro enfoque",
@@ -22,7 +23,25 @@
     "hero.tab3": "<span class=\"tab-num\">03</span> Desarrollo de mercado<span class=\"tab-progress\"></span>",
     "hero.cta1": "Ver nuestro enfoque",
     "hero.cta2": "Iniciar una conversación",
-    "who.kicker": "01 — Quiénes somos",
+    "purpose.kicker": "01 — Nuestro propósito",
+    "purpose.title": "Transformar la agricultura. Mejorar la vida de las personas.",
+    "purpose.lede": "Innovación biológica al servicio de un futuro más saludable, sostenible y próspero.",
+    "purpose.p1.title": "Salud humana",
+    "purpose.p1.text": "Impulsar prácticas agrícolas que contribuyan a una alimentación más saludable y ayuden a reducir riesgos evitables.",
+    "purpose.p1.alt": "Manos sosteniendo una canasta de verduras frescas",
+    "purpose.p2.title": "Responsabilidad ambiental",
+    "purpose.p2.text": "Buscar soluciones que ayuden a proteger el suelo, el agua y la biodiversidad.",
+    "purpose.p2.alt": "Manos plantando un plantín en la tierra",
+    "purpose.p3.title": "Innovación con propósito",
+    "purpose.p3.text": "Partir de una necesidad real del campo y evaluar cada tecnología a partir de la evidencia.",
+    "purpose.p3.alt": "Dos técnicos revisando plantas en un invernadero",
+    "purpose.p4.title": "Prosperidad compartida",
+    "purpose.p4.text": "Construir alianzas que generen valor para productores, desarrolladores, empresas, consumidores y comunidades.",
+    "purpose.p4.alt": "Una cosechadora trabajando en un lote de soja",
+    "purpose.p5.title": "Legado generacional",
+    "purpose.p5.text": "Contribuir a que el campo siga siendo productivo y genere oportunidades para las próximas generaciones.",
+    "purpose.p5.alt": "Un adulto y un niño caminando por campos verdes",
+    "who.kicker": "02 — Quiénes somos",
     "who.title": "Ingenieros agrónomos y especialistas en agronegocios con más de 25 años de experiencia profesional en Latinoamérica.",
     "who.p1": "SBI reúne más de 25 años de experiencia profesional en agronegocios, desarrollo de mercados y tecnologías agrícolas en Latinoamérica.",
     "who.p2": "Combinamos conocimiento agronómico, visión estratégica y experiencia comercial para conectar la innovación global con las necesidades reales de la agricultura latinoamericana.",
@@ -32,7 +51,7 @@
     "who.fact2": "una visión mundial para el scouting de innovación <span class=\"nowrap\">Ag-Biotech</span>",
     "who.fact3": "una red local en los principales mercados de la región",
     "who.statement": "Conectamos conocimiento, tecnología y mercado <strong>para transformar oportunidades de innovación en soluciones con impacto y crecimiento sostenible para la agricultura latinoamericana.</strong>",
-    "what.kicker": "02 — Qué hacemos",
+    "what.kicker": "03 — Qué hacemos",
     "what.title": "Con una visión global, identificamos tecnologías <span class=\"nowrap\">Ag-Biotech</span> en todo el mundo para responder a las necesidades de la agricultura latinoamericana.",
     "what.lede": "Identificamos oportunidades donde la innovación tecnológica pueda generar un diferencial real. Exploramos soluciones a escala global, evaluamos su potencial agronómico y comercial, y articulamos las capacidades técnicas, regulatorias y operativas necesarias para facilitar su adaptación, validación y desarrollo en los mercados regionales.",
     "what.a.title": "Partimos del problema",
@@ -42,7 +61,7 @@
     "what.c.title": "La llevamos al mercado",
     "what.c.text": "Evaluamos encaje local, evidencia, escalabilidad, regulación y tiempo de llegada al mercado, y ayudamos a construir el camino hacia la entrada comercial.",
     "what.statement": "No somos un distribuidor tradicional ni trabajamos a partir de un catálogo de productos. <strong>Primero identificamos la oportunidad y después buscamos la tecnología adecuada.</strong>",
-    "approach.kicker": "03 — Nuestro enfoque",
+    "approach.kicker": "04 — Nuestro enfoque",
     "approach.title": "Empezamos por el problema, no por un producto que vender.",
     "approach.lede": "Cinco etapas llevan una oportunidad desde una necesidad real en el campo hasta una solución comercial viable.",
     "approach.s1.title": "Necesidades reales",
@@ -52,7 +71,7 @@
     "approach.s4.title": "Validación",
     "approach.s4.text": "Evaluar su diferencial, aplicabilidad, escalabilidad y potencial de adaptación local.",
     "approach.s5.text": "Ayudar a transformar la oportunidad en una solución comercial viable.",
-    "look.kicker": "04 — Qué buscamos",
+    "look.kicker": "05 — Qué buscamos",
     "look.title": "Tecnologías con encaje real y potencial de escala.",
     "look.lede": "No se trata de sumar productos: buscamos soluciones diferenciadas para problemas relevantes.",
     "look.c1.title": "Valor agronómico",
@@ -68,7 +87,7 @@
     "look.f4": "Escalabilidad",
     "look.f5": "Regulación",
     "look.f6": "Mercado",
-    "think.kicker": "05 — Cómo pensamos",
+    "think.kicker": "06 — Cómo pensamos",
     "think.title": "La innovación solo importa cuando tiene sentido técnico, comercial y económico.",
     "think.a1.title": "Visión global",
     "think.a1.text": "Buscamos tecnologías y soluciones más allá de los mercados tradicionales.",
@@ -80,7 +99,7 @@
     "think.a4.text": "Una tecnología no solo debe ser innovadora: tiene que funcionar en el campo y en el negocio.",
     "think.a5.title": "Innovación y mercado",
     "think.a5.text": "Transformamos capacidades tecnológicas en oportunidades comerciales concretas.",
-    "contact.kicker": "06 — Hablemos",
+    "contact.kicker": "07 — Hablemos",
     "contact.title": "¿Una tecnología, una necesidad o una idea que valga la pena explorar?",
     "contact.lede": "Queremos conversar con empresas <span class=\"nowrap\">Ag-Biotech</span>, desarrolladores de tecnologías agrícolas, fabricantes y socios de toda la cadena de valor agrícola, en Europa y Latinoamérica.",
     "contact.cardTitle": "Contáctanos",
@@ -99,9 +118,11 @@
   const STORAGE_KEY = "sbi-lang";
   const nodes = document.querySelectorAll("[data-i18n]");
   const ariaNodes = document.querySelectorAll("[data-i18n-aria]");
+  const altNodes = document.querySelectorAll("[data-i18n-alt]");
   const EN = {};
   nodes.forEach((el) => { EN[el.dataset.i18n] = el.innerHTML; });
   ariaNodes.forEach((el) => { EN[el.dataset.i18nAria] = el.getAttribute("aria-label"); });
+  altNodes.forEach((el) => { EN[el.dataset.i18nAlt] = el.alt; });
   EN["meta.title"] = document.title;
   const metaDesc = document.querySelector('meta[name="description"]');
   EN["meta.description"] = metaDesc ? metaDesc.content : "";
@@ -118,6 +139,10 @@
     ariaNodes.forEach((el) => {
       const text = dict[el.dataset.i18nAria];
       if (text !== undefined) el.setAttribute("aria-label", text);
+    });
+    altNodes.forEach((el) => {
+      const text = dict[el.dataset.i18nAlt];
+      if (text !== undefined) el.alt = text;
     });
     document.title = dict["meta.title"];
     if (metaDesc) metaDesc.content = dict["meta.description"];

@@ -491,3 +491,30 @@ a.contact-line:hover .contact-value { color: var(--green); }
 .contact-item:last-child { border-bottom: 0; padding-bottom: 0; }
 .contact-item:hover .contact-value { color: var(--green); }
 .contact-icon { width: 24px; height: 16px; flex: none; fill: none; stroke: var(--green); stroke-width: 1.6; stroke-linejoin: round; }
+
+/* ---------- Our purpose: five pillars (3 + 2 on desktop) ---------- */
+.purpose-grid {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(6, 1fr); gap: 22px;
+}
+.purpose-card {
+  grid-column: span 2;
+  background: var(--paper); border: 1px solid var(--mist); border-radius: var(--radius);
+  overflow: hidden; display: flex; flex-direction: column;
+}
+.purpose-card:nth-child(4) { grid-column: 2 / span 2; }
+.purpose-card img { display: block; width: 100%; aspect-ratio: 3 / 2; height: auto; object-fit: cover; }
+.purpose-body { padding: 22px 24px 26px; }
+.purpose-num { font: 800 13px var(--font-display); letter-spacing: .12em; color: var(--green); }
+.purpose-body h3 { font-size: 20px; margin: 8px 0 8px; }
+.purpose-body p { color: var(--slate); font-size: 15.5px; }
+
+@media (max-width: 1080px) {
+  .purpose-grid { grid-template-columns: repeat(2, 1fr); }
+  .purpose-card, .purpose-card:nth-child(4) { grid-column: auto; }
+  .purpose-card:nth-child(5) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 11px); }
+}
+@media (max-width: 640px) {
+  .purpose-grid { grid-template-columns: 1fr; }
+  .purpose-card:nth-child(5) { grid-column: auto; width: auto; }
+}
